@@ -9,7 +9,7 @@
 ## 🚀 About Me
 
 I am a **Software Developer & Tech Entrepreneur** based in Benin.  
-Currently a student at **IFRI Benin** and a freelance developer, I specialize in **web and mobile development**, creating innovative solutions for startups and enterprises.  
+Software Developer & Tech Entrepreneur based in Benin (IFRI alumnus / RSync Lab founder)
 
 I love **learning new technologies**, sharing knowledge, and collaborating on impactful projects.
 
